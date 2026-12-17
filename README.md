@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Safi 👋
 
-<!--
-**safixd75/safixd75** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student at Uttara University, Dhaka
+🛡️ Interested in cybersecurity and a member of my university's Cyber Security Club
+💻 Currently learning C and exploring programming fundamentals
+🤖 Curious about AI development tools and how they can be used to build things
+🎮 Off the keyboard: PUBG Mobile and Mobile Legends: Bang Bang
 
-Here are some ideas to get you started:
+## Currently exploring
+- C programming
+- Cybersecurity basics
+- AI tools and developer platforms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> Still learning, still building — one project at a time.
